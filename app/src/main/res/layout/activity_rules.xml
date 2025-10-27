@@ -1,0 +1,244 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Theme background (set via code to background / background2) -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Readability scrim -->
+    <View
+        android:background="#660B0F1A"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Content -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Top bar -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:src="@drawable/ic_arrow_left"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:padding="6dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:text="Rules"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#FFFFFF"
+                android:shadowColor="#80000000"
+                android:shadowDx="0" android:shadowDy="1" android:shadowRadius="2"
+                android:layout_marginStart="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <ScrollView
+            android:fillViewport="true"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Card: How to Play -->
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:padding="14dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="How to Play"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_drag"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            app:tint="#FFFFFF" />
+
+                        <TextView
+                            android:text="Drag to aim — the farther you drag, the stronger the shot."
+                            android:textColor="#E6FFFFFF"
+                            android:layout_marginStart="10dp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_bounce"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            app:tint="#FFFFFF" />
+
+                        <TextView
+                            android:text="Balls bounce off walls with near-real physics. Use bank shots!"
+                            android:textColor="#E6FFFFFF"
+                            android:layout_marginStart="10dp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_target"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            app:tint="#FFFFFF" />
+
+                        <TextView
+                            android:text="Hit all targets to win the level."
+                            android:textColor="#E6FFFFFF"
+                            android:layout_marginStart="10dp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <Space android:layout_width="0dp" android:layout_height="12dp"/>
+
+                <!-- Card: Scoring -->
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:padding="14dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="Scoring"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_star_filled"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            app:tint="#FFD54F" />
+
+                        <TextView
+                            android:text="More shots left = more stars (up to 3)."
+                            android:textColor="#E6FFFFFF"
+                            android:layout_marginStart="10dp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <Space android:layout_width="0dp" android:layout_height="12dp"/>
+
+                <!-- Card: Pro Tips -->
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:padding="14dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="Pro Tips"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:text="• Fire again immediately — you don’t need to wait for balls to stop.\n• Try shooting downward to bounce up to high targets.\n• Turn off Trajectory Preview in Settings for a harder challenge."
+                        android:textColor="#E6FFFFFF"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Bottom buttons -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnClose"
+                android:text="Close"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/btn_secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"/>
+
+            <Space android:layout_width="12dp" android:layout_height="0dp"/>
+
+            <Button
+                android:id="@+id/btnPlayNow"
+                android:text="Play Now"
+                android:textAllCaps="false"
+                android:textColor="#0B1220"
+                android:background="@drawable/btn_primary"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
+

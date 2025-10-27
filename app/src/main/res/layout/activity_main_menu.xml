@@ -1,0 +1,236 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Dynamic background (set in code via Theme.backgroundRes) -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Subtle scrim for readability -->
+    <View
+        android:background="#660B0F1A"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Hero / Title -->
+        <LinearLayout
+            android:id="@+id/hero"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:text="Ballistic Puzzle"
+                android:textStyle="bold"
+                android:textSize="28sp"
+                android:textColor="#FFFFFF"
+                android:shadowColor="#80000000"
+                android:shadowDx="0"
+                android:shadowDy="1"
+                android:shadowRadius="3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/tvSubtitle"
+                android:text="Bounce. Bank. Bullseye."
+                android:textSize="14sp"
+                android:textColor="#E6FFFFFF"
+                android:layout_marginTop="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- Menu container (glass card) -->
+        <LinearLayout
+            android:id="@+id/menuCard"
+            android:orientation="vertical"
+            android:background="@drawable/menu_card_bg"
+            android:padding="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Button: Play -->
+            <LinearLayout
+                android:id="@+id/btnPlay"
+                android:background="@drawable/menu_btn_bg"
+                android:padding="14dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp">
+
+                <ImageView
+                    android:src="@drawable/ic_play"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    app:tint="#0B1220" />
+
+                <TextView
+                    android:text="Play"
+                    android:textStyle="bold"
+                    android:textColor="#0B1220"
+                    android:textSize="16sp"
+                    android:layout_marginStart="10dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <ImageView
+                    android:src="@drawable/arrow_right"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    app:tint="#0B1220" />
+            </LinearLayout>
+
+            <!-- Button: Levels -->
+            <LinearLayout
+                android:id="@+id/btnLevels"
+                android:background="@drawable/menu_btn_bg_secondary"
+                android:padding="14dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp">
+
+                <ImageView
+                    android:src="@drawable/ic_levels"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    app:tint="#FFFFFF" />
+
+                <TextView
+                    android:text="Levels"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:layout_marginStart="10dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <ImageView
+                    android:src="@drawable/arrow_right"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+
+            <!-- Button: Settings -->
+            <LinearLayout
+                android:id="@+id/btnSettings"
+                android:background="@drawable/menu_btn_bg_secondary"
+                android:padding="14dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp">
+
+                <ImageView
+                    android:src="@drawable/ic_settings"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    app:tint="#FFFFFF" />
+
+                <TextView
+                    android:text="Settings"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:layout_marginStart="10dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <ImageView
+                    android:src="@drawable/arrow_right"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+
+            <!-- Button: Rules -->
+            <LinearLayout
+                android:id="@+id/btnRules"
+                android:background="@drawable/menu_btn_bg_secondary"
+                android:padding="14dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp">
+
+                <ImageView
+                    android:src="@drawable/ic_rules"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    app:tint="#FFFFFF" />
+
+                <TextView
+                    android:text="Rules"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:layout_marginStart="10dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <ImageView
+                    android:src="@drawable/arrow_right"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+
+            <!-- Button: Exit -->
+            <LinearLayout
+                android:id="@+id/btnExit"
+                android:background="@drawable/menu_btn_bg_secondary"
+                android:padding="14dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp">
+
+                <ImageView
+                    android:src="@drawable/ic_exit"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    app:tint="#FFFFFF" />
+
+                <TextView
+                    android:text="Exit"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:layout_marginStart="10dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <ImageView
+                    android:src="@drawable/arrow_right"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
